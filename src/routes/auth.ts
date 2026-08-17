@@ -38,7 +38,7 @@ function startAuth(res: Response): void {
 authRouter.get("/login", (_req, res) => startAuth(res));
 authRouter.get("/link", (_req, res) => startAuth(res));
 
-authRouter.get("/callback", async (req, res) => {
+authRouter.get("/", async (req, res) => {
   const frontendUrl = getFrontendUrl();
 
   if (req.query.error) {
